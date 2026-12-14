@@ -11,6 +11,8 @@ A round timer stays at the top of the screen as you scroll. It is one row that n
 
 **Present** opens the current round full screen for the projector, with the timer along the top. Names are sized to fill the screen. Use the arrow keys or the bar's ◀ ▶ to change rounds, and ✕ or Esc to go back.
 
+Keep apart, Keep together and Balance groups sit inside one **🔒 Teacher settings** panel. It is closed every time the page opens, and it folds away (with everything inside it) when you tap Make rotation or Present, so the settings are never on the projector.
+
 The summary line (pair repeats, balance, keep-apart) sits in a closed **Mix details** panel under Make rotation, out of the students' view. Printouts show only the class and date.
 
 **💾 Save** keeps the rotation by name in this browser and locks it, so Re-roll can't replace it (tap 🔒 to unlock). Saved rotations are listed at the bottom of the page with the round you're on. To use one on another computer, download the **⬇ CSV** and use **Load from a CSV** there.

@@ -28,6 +28,9 @@ select#listSelect { min-width: 160px; }
 .setup select { display: block; margin-top: 4px; }
 details { margin: 8px 0; }
 summary { cursor: pointer; color: var(--accent); }
+.teacherbox { border: 1px dashed var(--line); border-radius: 10px; padding: 8px 12px; }
+.teacherbox > summary { font-weight: 600; }
+.teacherbox details { margin-left: 4px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { border: 1px solid var(--line); background: #eef4ff; border-radius: 999px; padding: 6px 12px; cursor: pointer; font: inherit; color: var(--ink); }
 .chip.away { background: #fff; color: #9aa1ae; text-decoration: line-through; border-style: dashed; }
