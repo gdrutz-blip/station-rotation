@@ -758,9 +758,21 @@
   $('tPrev').onclick = function () { nextRound(-1); };
   setInterval(function () { if (timer.endsAt) updateTimer(); }, 250);
 
+  // Teacher settings: closed on every load, and folded away (with everything inside) when it's closed,
+  // when a rotation is made and when present mode opens, so students never see them on the projector.
+  function hideTeacher() {
+    var box = $('teacherBox'); if (!box) return;
+    box.open = false;
+    Array.prototype.forEach.call(box.querySelectorAll('details'), function (d) { d.open = false; });
+  }
+  $('teacherBox').addEventListener('toggle', function () { if (!this.open) hideTeacher(); });
+  $('make').addEventListener('click', hideTeacher);
+  $('tPresent').addEventListener('click', hideTeacher);
+
   function renderAll() { renderSaved(); renderLists(); renderChips(); renderRounds(); renderInfo(); renderTags(); renderResults(); }
   $('stations').value = settings.stations || 6;
   $('stationNames').value = settings.stationNames || '';
   renderAll();
+  hideTeacher();
   if (last) { setView('byRound'); }
 })();
